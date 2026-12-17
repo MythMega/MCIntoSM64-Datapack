@@ -1,0 +1,2 @@
+summon marker ~ ~0.5 ~ {Tags:["scuttlebug", "sm64"]}
+tellraw @s [{"bold":true,"color":"dark_gray","text":"Scuttlebug"}," has been placed."]
