@@ -1,1 +1,1 @@
-particle dust{color:[0.490,0.827,0.988],scale:1} ~ ~ ~ 0.15 0.15 0.15 0 20 force
+particle dust{color:[0.400,0.700,0.950],scale:1} ~ ~ ~ 0.15 0.15 0.15 0 20 force

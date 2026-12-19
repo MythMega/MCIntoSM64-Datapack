@@ -29,6 +29,11 @@ execute as @e[type=marker,tag=world_spawn] at @s run function sm64entityviewer:z
 
 # objets
 execute as @e[type=marker,tag=blue_coin_switch] at @s run function sm64entityviewer:zsys/particles/object/blue_coin_switch
+execute as @e[type=marker,tag=warppipe] at @s run function sm64entityviewer:zsys/particles/object/warppipe
+execute as @e[type=marker,tag=teleporter] at @s run function sm64entityviewer:zsys/particles/object/teleporter
+execute as @e[type=marker,tag=secrettp] at @s run function sm64entityviewer:zsys/particles/object/secrettp
+execute as @e[type=marker,tag=heart] at @s run function sm64entityviewer:zsys/particles/object/heart
+execute as @e[type=marker,tag=oneup] at @s run function sm64entityviewer:zsys/particles/object/oneup
 
 # mobs
 execute as @e[type=marker,tag=bobomb] at @s run function sm64entityviewer:zsys/particles/mobs/bobomb
@@ -44,7 +49,7 @@ execute as @e[type=marker,tag=bigmri] at @s run function sm64entityviewer:zsys/p
 execute as @e[type=marker,tag=blizzard] at @s run function sm64entityviewer:zsys/particles/mobs/blizzard
 execute as @e[type=marker,tag=bulletbill] at @s run function sm64entityviewer:zsys/particles/mobs/bulletbill
 execute as @e[type=marker,tag=bully] at @s run function sm64entityviewer:zsys/particles/mobs/bully
-execute as @e[type=marker,tag=chillbully] at @s run function sm64entityviewer:zsys/particles/mobs/chillbully
+execute as @e[type=marker,tag=bigchillbully] at @s run function sm64entityviewer:zsys/particles/mobs/bigchillbully
 execute as @e[type=marker,tag=eyerok] at @s run function sm64entityviewer:zsys/particles/mobs/eyerok
 execute as @e[type=marker,tag=flyguy] at @s run function sm64entityviewer:zsys/particles/mobs/flyguy
 execute as @e[type=marker,tag=giantgoomba] at @s run function sm64entityviewer:zsys/particles/mobs/giantgoomba
@@ -56,7 +61,7 @@ execute as @e[type=marker,tag=piranha] at @s run function sm64entityviewer:zsys/
 execute as @e[type=marker,tag=pokey] at @s run function sm64entityviewer:zsys/particles/mobs/pokey
 execute as @e[type=marker,tag=scuttlebug] at @s run function sm64entityviewer:zsys/particles/mobs/scuttlebug
 execute as @e[type=marker,tag=skeeter] at @s run function sm64entityviewer:zsys/particles/mobs/skeeter
-execute as @e[type=marker,tag=smallchillbully] at @s run function sm64entityviewer:zsys/particles/mobs/smallchillbully
+execute as @e[type=marker,tag=chillbully] at @s run function sm64entityviewer:zsys/particles/mobs/chillbully
 execute as @e[type=marker,tag=snowman] at @s run function sm64entityviewer:zsys/particles/mobs/snowman
 execute as @e[type=marker,tag=snufit] at @s run function sm64entityviewer:zsys/particles/mobs/snufit
 execute as @e[type=marker,tag=spindrift] at @s run function sm64entityviewer:zsys/particles/mobs/spindrift
@@ -73,4 +78,5 @@ execute as @e[type=marker,tag=yellow_coin] at @s run tp @s ~ ~ ~ ~2 ~
 execute as @e[type=marker,tag=blue_coin] at @s run tp @s ~ ~ ~ ~2 ~
 execute as @e[type=marker,tag=star] at @s run tp @s ~ ~ ~ ~1 ~
 execute as @e[type=marker,tag=secret] at @s run tp @s ~ ~ ~ ~1 ~
+execute as @e[type=marker,tag=heart] at @s run tp @s ~ ~ ~ ~0.2 ~
 
